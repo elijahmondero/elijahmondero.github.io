@@ -1,28 +1,13 @@
 [
   {
-    "id": "ai-and-the-future-of-work-displacement-creation-and-the-shifting-landscape",
-    "title": "AI and the Future of Work: Displacement, Creation, and the Shifting Landscape",
-    "excerpt": "Artificial intelligence is rapidly reshaping the global job market, displacing some roles while creating millions of new opportunities. Explore the sectors most affected, the emerging careers, and how individuals and organizations can navigate this significant transition."
+    "id": "agentic-development-life-cycle",
+    "title": "The Agentic Development Life Cycle: Beyond TDD to Evaluation-Driven Development (EDD)",
+    "excerpt": "Writing code is only 20% of software engineering. As autonomous multi-agent pipelines take over the journey from PRD to production, traditional TDD and BDD are no longer sufficient to govern the macro lifecycle. Enter Evaluation-Driven Development (EDD)\u2014where rubric scoring, automated evals, and strategic human gates tame the chaos of probabilistic software systems."
   },
   {
     "id": "beyond-code-generation-how-claude-code-mcp-and-plu",
     "title": "Beyond Code Generation: How Claude Code, MCP, and Plugins Are Revolutionizing AI Development Through Context",
     "excerpt": "The landscape of AI development is rapidly shifting from simple code generation to sophisticated, agentic systems. This post explores how Anthropic's Claude Code, powered by innovations like the Model Context Protocol (MCP), Command Line Interfaces (CLI), and robust plugin architecture, is leading this charge by prioritizing persistent context and autonomous capabilities."
-  },
-  {
-    "id": "beyond-the-chat-window-understanding-the-rise-of-ambient-agents",
-    "title": "Beyond the Chat Window: Understanding the Rise of Ambient Agents",
-    "excerpt": "Move over, chatbots. Ambient agents are a new wave of AI designed to work proactively in the background, monitoring information streams and taking intelligent action \u2013 often with smart human oversight. Discover how these agents differ from traditional AI and why the 'human-in-the-loop' is key to their success."
-  },
-  {
-    "id": "beyond-training-why-test-time-compute-is-reshaping-ai-performance",
-    "title": "Beyond Training: Why Test-Time Compute is Reshaping AI Performance",
-    "excerpt": "Explore Test-Time Compute (TTC), the crucial-yet-often-overlooked computational cost of running AI models *after* training. Discover why TTC is a bottleneck for modern AI, its impact on user experience and cost, and how techniques like 'slow thinking' and Meta Reinforcement Fine-Tuning are unlocking new levels of AI reasoning."
-  },
-  {
-    "id": "boost-your-vs-code-workflow-using-google-gemini-with-the-cline-extension",
-    "title": "Boost Your VS Code Workflow: Using Google Gemini with the 'cline' Extension",
-    "excerpt": "Bring the power of Google Gemini's AI coding assistance directly into your VS Code editor with the 'cline' extension. Streamline your development process and get context-aware help without leaving your IDE."
   },
   {
     "id": "building-step-by-step-ai-workflows-with-google-adks-sequentialagent",
@@ -35,18 +20,33 @@
     "excerpt": "Discover the essential container images for .NET, ReactJS, and Generative AI developers to streamline your development workflow and enhance productivity."
   },
   {
-    "id": "decoding-ai-agents-capabilities-challenges-and-a-c",
-    "title": "Decoding AI Agents: Capabilities, Challenges, and a Call for Responsible Governance",
-    "excerpt": "AI agents are transforming how we work, excelling in defined tasks but still trailing human intuition in complex research. This post explores their impressive capabilities, the pitfalls of treating them like human employees, the urgent need for robust governance, and critical safety concerns as these autonomous systems rapidly integrate into our businesses."
+    "id": "dotnet-9-release",
+    "title": ".NET 9 Release: What's New and Improved",
+    "excerpt": "Discover the latest features, breaking changes, and updates in the .NET 9 release, including new security measures, API changes, and improvements in C# 13."
   },
   {
-    "id": "deep-dive-into-llms-like-chatgpt-a-detailed-summary",
-    "title": "Deep Dive into LLMs like ChatGPT \u2013 A Detailed Summary",
-    "excerpt": "Explore the fascinating world of Large Language Models (LLMs) like ChatGPT. Understand their architecture, training processes, and capabilities through this comprehensive deep dive summary."
+    "id": "eval-driven-development-adlc-industry-practices",
+    "title": "Eval-Driven Development in the AI Lifecycle: Beyond Vibe Checks to Production Rigor",
+    "excerpt": "In non-deterministic AI agents and LLM applications, standard unit tests break down. Eval-Driven Development (EDD) establishes objective, reproducible evaluation suites that replace 'vibe checks' with multi-tiered assertions, agentic trajectory metrics, and a continuous telemetry flywheel across the AI Development Life Cycle (ADLC)."
   },
   {
-    "id": "deepseek-china-ai-competition",
-    "title": "South Korea's DeepSeek Faces Competition from China's AI Giants",
-    "excerpt": "South Korea's leading AI company, DeepSeek, is encountering increasing competition from China's rapidly advancing AI sector."
+    "id": "exploring-rag-techniques",
+    "title": "Exploring RAG (Retrieval-Augmented Generation) Techniques with Example Code",
+    "excerpt": "Discover the power of Retrieval-Augmented Generation (RAG) techniques in enhancing the capabilities of language models. This blog post provides a detailed guide on building a RAG application with LangChain, including example code and practical use cases."
+  },
+  {
+    "id": "from-chains-to-brains-how-langgraph-is-building-the-deep-agents-of-tomorrow",
+    "title": "From Chains to Brains: How LangGraph is Building the 'Deep Agents' of Tomorrow",
+    "excerpt": "LangChain made building LLM apps easy, but its linear 'chains' limited agent intelligence. Enter LangGraph, a powerful evolution that uses graph-based logic to create stateful, cyclical, and truly smart 'deep agents' capable of complex reasoning and self-correction. Discover how this shift is changing AI development."
+  },
+  {
+    "id": "net-ai-template-now-available-in-preview",
+    "title": ".NET AI Template Now Available in Preview",
+    "excerpt": "Microsoft has announced a new AI Chat Web App template, now available in preview. This template is designed to simplify AI development with .NET by providing scaffolding and guidance within Visual Studio, Visual Studio Code, and the .NET CLI."
+  },
+  {
+    "id": "openai-agents-sdk-adds-support-for-model-context-protocol-mcp",
+    "title": "OpenAI Agents SDK Adds Support for Model Context Protocol (MCP)",
+    "excerpt": "OpenAI recently announced the integration of Model Context Protocol (MCP) into their Agents SDK. This addition bridges the gap between AI models and various data sources, making AI development more efficient and versatile."
   }
 ]
