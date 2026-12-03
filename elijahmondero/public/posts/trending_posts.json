@@ -5,14 +5,9 @@
     "excerpt": "Writing code is only 20% of software engineering. As autonomous multi-agent pipelines take over the journey from PRD to production, traditional TDD and BDD are no longer sufficient to govern the macro lifecycle. Enter Evaluation-Driven Development (EDD)\u2014where rubric scoring, automated evals, and strategic human gates tame the chaos of probabilistic software systems."
   },
   {
-    "id": "beyond-code-generation-how-claude-code-mcp-and-plu",
-    "title": "Beyond Code Generation: How Claude Code, MCP, and Plugins Are Revolutionizing AI Development Through Context",
-    "excerpt": "The landscape of AI development is rapidly shifting from simple code generation to sophisticated, agentic systems. This post explores how Anthropic's Claude Code, powered by innovations like the Model Context Protocol (MCP), Command Line Interfaces (CLI), and robust plugin architecture, is leading this charge by prioritizing persistent context and autonomous capabilities."
-  },
-  {
-    "id": "building-step-by-step-ai-workflows-with-google-adks-sequentialagent",
-    "title": "Building Step-by-Step AI Workflows with Google ADK's SequentialAgent",
-    "excerpt": "Explore how Google's Agent Development Kit (ADK) simplifies multi-agent system creation, focusing on the SequentialAgent \u2013 a powerful tool for building structured, step-by-step AI workflows by orchestrating tasks in a defined sequence."
+    "id": "eval-driven-development-adlc-industry-practices",
+    "title": "Eval-Driven Development in the AI Lifecycle: Beyond Vibe Checks to Production Rigor",
+    "excerpt": "In non-deterministic AI agents and LLM applications, standard unit tests break down. Eval-Driven Development (EDD) establishes objective, reproducible evaluation suites that replace 'vibe checks' with multi-tiered assertions, agentic trajectory metrics, and a continuous telemetry flywheel across the AI Development Life Cycle (ADLC)."
   },
   {
     "id": "container-images-for-developers",
@@ -20,33 +15,13 @@
     "excerpt": "Discover the essential container images for .NET, ReactJS, and Generative AI developers to streamline your development workflow and enhance productivity."
   },
   {
-    "id": "dotnet-9-release",
-    "title": ".NET 9 Release: What's New and Improved",
-    "excerpt": "Discover the latest features, breaking changes, and updates in the .NET 9 release, including new security measures, API changes, and improvements in C# 13."
-  },
-  {
-    "id": "eval-driven-development-adlc-industry-practices",
-    "title": "Eval-Driven Development in the AI Lifecycle: Beyond Vibe Checks to Production Rigor",
-    "excerpt": "In non-deterministic AI agents and LLM applications, standard unit tests break down. Eval-Driven Development (EDD) establishes objective, reproducible evaluation suites that replace 'vibe checks' with multi-tiered assertions, agentic trajectory metrics, and a continuous telemetry flywheel across the AI Development Life Cycle (ADLC)."
-  },
-  {
     "id": "exploring-rag-techniques",
     "title": "Exploring RAG (Retrieval-Augmented Generation) Techniques with Example Code",
     "excerpt": "Discover the power of Retrieval-Augmented Generation (RAG) techniques in enhancing the capabilities of language models. This blog post provides a detailed guide on building a RAG application with LangChain, including example code and practical use cases."
   },
   {
-    "id": "from-chains-to-brains-how-langgraph-is-building-the-deep-agents-of-tomorrow",
-    "title": "From Chains to Brains: How LangGraph is Building the 'Deep Agents' of Tomorrow",
-    "excerpt": "LangChain made building LLM apps easy, but its linear 'chains' limited agent intelligence. Enter LangGraph, a powerful evolution that uses graph-based logic to create stateful, cyclical, and truly smart 'deep agents' capable of complex reasoning and self-correction. Discover how this shift is changing AI development."
-  },
-  {
-    "id": "net-ai-template-now-available-in-preview",
-    "title": ".NET AI Template Now Available in Preview",
-    "excerpt": "Microsoft has announced a new AI Chat Web App template, now available in preview. This template is designed to simplify AI development with .NET by providing scaffolding and guidance within Visual Studio, Visual Studio Code, and the .NET CLI."
-  },
-  {
-    "id": "openai-agents-sdk-adds-support-for-model-context-protocol-mcp",
-    "title": "OpenAI Agents SDK Adds Support for Model Context Protocol (MCP)",
-    "excerpt": "OpenAI recently announced the integration of Model Context Protocol (MCP) into their Agents SDK. This addition bridges the gap between AI models and various data sources, making AI development more efficient and versatile."
+    "id": "testing-strategies",
+    "title": "Testing Strategies and Integration with BDD, TDD, ReqNRoll, Playwright, and Test Containers on a ReactJS, .NET 8, and MSSQL Setup",
+    "excerpt": "Explore the integration of BDD, TDD, ReqNRoll, Playwright, and Test Containers in your ReactJS, .NET 8, and MSSQL projects to enhance your software quality and streamline development processes."
   }
 ]
