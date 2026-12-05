@@ -1,8 +1,28 @@
 [
   {
+    "id": "agentic-development-life-cycle",
+    "title": "The Agentic Development Life Cycle: Beyond TDD to Evaluation-Driven Development (EDD)",
+    "excerpt": "Writing code is only 20% of software engineering. As autonomous multi-agent pipelines take over the journey from PRD to production, traditional TDD and BDD are no longer sufficient to govern the macro lifecycle. Enter Evaluation-Driven Development (EDD)\u2014where rubric scoring, automated evals, and strategic human gates tame the chaos of probabilistic software systems."
+  },
+  {
     "id": "container-images-for-developers",
     "title": "Top Container Images Every .NET, ReactJS, and Generative AI Developer Must Have",
     "excerpt": "Discover the essential container images for .NET, ReactJS, and Generative AI developers to streamline your development workflow and enhance productivity."
+  },
+  {
+    "id": "eval-driven-development-adlc-industry-practices",
+    "title": "Eval-Driven Development in the AI Lifecycle: Beyond Vibe Checks to Production Rigor",
+    "excerpt": "In non-deterministic AI agents and LLM applications, standard unit tests break down. Eval-Driven Development (EDD) establishes objective, reproducible evaluation suites that replace 'vibe checks' with multi-tiered assertions, agentic trajectory metrics, and a continuous telemetry flywheel across the AI Development Life Cycle (ADLC)."
+  },
+  {
+    "id": "exploring-minimal-apis-vs-controllers-in-aspnet-core",
+    "title": "Exploring Minimal APIs vs. Controllers in ASP.NET Core",
+    "excerpt": "Explore the differences between Minimal APIs and Controllers in ASP.NET Core, understanding their implementations, performance aspects, and when to use each approach."
+  },
+  {
+    "id": "from-net-to-reactive-java-my-agentic-journey-to-hi",
+    "title": "From .NET to Reactive Java: My Agentic Journey to High-Quality Software",
+    "excerpt": "Discover how a seasoned .NET developer leveraged agentic coding, specifically with an AI co-pilot, to successfully build a complex Java/React application using Spring Boot, WebFlux, OpenTelemetry, and more. This journey redefines the SDLC, showcasing how AI partnership accelerates learning and delivers high-quality software."
   },
   {
     "id": "testing-strategies",
