@@ -5,38 +5,13 @@
     "excerpt": "Discover the essential container images for .NET, ReactJS, and Generative AI developers to streamline your development workflow and enhance productivity."
   },
   {
-    "id": "testing-strategies",
-    "title": "Testing Strategies and Integration with BDD, TDD, ReqNRoll, Playwright, and Test Containers on a ReactJS, .NET 8, and MSSQL Setup",
-    "excerpt": "Explore the integration of BDD, TDD, ReqNRoll, Playwright, and Test Containers in your ReactJS, .NET 8, and MSSQL projects to enhance your software quality and streamline development processes."
-  },
-  {
-    "id": "from-net-to-reactive-java-my-agentic-journey-to-hi",
-    "title": "From .NET to Reactive Java: My Agentic Journey to High-Quality Software",
-    "excerpt": "Discover how a seasoned .NET developer leveraged agentic coding, specifically with an AI co-pilot, to successfully build a complex Java/React application using Spring Boot, WebFlux, OpenTelemetry, and more. This journey redefines the SDLC, showcasing how AI partnership accelerates learning and delivers high-quality software."
-  },
-  {
-    "id": "net-ai-template-now-available-in-preview",
-    "title": ".NET AI Template Now Available in Preview",
-    "excerpt": "Microsoft has announced a new AI Chat Web App template, now available in preview. This template is designed to simplify AI development with .NET by providing scaffolding and guidance within Visual Studio, Visual Studio Code, and the .NET CLI."
-  },
-  {
-    "id": "dotnet-10-preview",
-    "title": "Microsoft\u2019s .NET 10 Arrives in First Preview",
-    "excerpt": ".NET 10 introduces C# 14 and adds major enhancements to the .NET runtime, SDK, libraries, ASP.NET Core, Blazor, and .NET MAUI, aiming for a production release in November."
-  },
-  {
     "id": "dotnet-9-release",
     "title": ".NET 9 Release: What's New and Improved",
     "excerpt": "Discover the latest features, breaking changes, and updates in the .NET 9 release, including new security measures, API changes, and improvements in C# 13."
   },
   {
-    "id": "importance-scalable-architecture-small-projects",
-    "title": "The Importance of Scalable Architecture in Small Scale Projects: A .NET Community Discussion",
-    "excerpt": "In a recent discussion on the .NET subreddit, the community delved into the importance of scalable architecture in small-scale projects. While opinions varied, a common theme emerged: even for smaller projects, considering future scalability is crucial for long-term success."
-  },
-  {
-    "id": "beyond-training-why-test-time-compute-is-reshaping-ai-performance",
-    "title": "Beyond Training: Why Test-Time Compute is Reshaping AI Performance",
-    "excerpt": "Explore Test-Time Compute (TTC), the crucial-yet-often-overlooked computational cost of running AI models *after* training. Discover why TTC is a bottleneck for modern AI, its impact on user experience and cost, and how techniques like 'slow thinking' and Meta Reinforcement Fine-Tuning are unlocking new levels of AI reasoning."
+    "id": "testing-strategies",
+    "title": "Testing Strategies and Integration with BDD, TDD, ReqNRoll, Playwright, and Test Containers on a ReactJS, .NET 8, and MSSQL Setup",
+    "excerpt": "Explore the integration of BDD, TDD, ReqNRoll, Playwright, and Test Containers in your ReactJS, .NET 8, and MSSQL projects to enhance your software quality and streamline development processes."
   }
 ]
